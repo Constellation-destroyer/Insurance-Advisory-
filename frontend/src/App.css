@@ -10,7 +10,16 @@
 
 /* Custom component styles */
 .insurance-card {
-  @apply bg-white rounded-lg shadow-sm border border-gray-200 p-6 hover:shadow-md transition-shadow;
+  background-color: #fff;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 2px 0 rgba(0,0,0,0.05);
+  border: 1px solid #e5e7eb;
+  padding: 1.5rem;
+  transition: box-shadow 0.2s;
+}
+
+.insurance-card:hover {
+  box-shadow: 0 4px 6px 0 rgba(0,0,0,0.1);
 }
 
 .btn-primary {
