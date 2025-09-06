@@ -1,4 +1,3 @@
-// frontend/src/components/Dashboard/Dashboard.js
 import React, { useState, useEffect } from 'react';
 import IncomeTracker from './IncomeTracker';
 import PolicyRecommendations from './PolicyRecommendations';
